@@ -1,0 +1,1 @@
+double minWidthDesktop = 650;

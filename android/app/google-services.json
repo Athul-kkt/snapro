@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "257558461606",
+    "project_id": "akhil-kkt-photo-share",
+    "storage_bucket": "akhil-kkt-photo-share.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:257558461606:android:8993caacd3533868bc0867",
+        "android_client_info": {
+          "package_name": "com.app.snapro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "257558461606-c0njhk6fb5nfupa9qisav82gvsrf3nc0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVDGcKWQk1ZGdW4SdakkRo1MJFsGaobl0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "257558461606-c0njhk6fb5nfupa9qisav82gvsrf3nc0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:257558461606:android:ccbd9fe51b4be5bbbc0867",
+        "android_client_info": {
+          "package_name": "com.photoshareapp.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "257558461606-c0njhk6fb5nfupa9qisav82gvsrf3nc0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVDGcKWQk1ZGdW4SdakkRo1MJFsGaobl0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "257558461606-c0njhk6fb5nfupa9qisav82gvsrf3nc0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
